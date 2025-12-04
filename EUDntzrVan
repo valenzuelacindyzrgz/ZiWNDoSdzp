@@ -1,0 +1,10 @@
+import random
+
+def generate_random_sequence(length):
+    sequence = ''
+    for i in range(length):
+        sequence += random.choice('ATGC')
+    return sequence
+
+random_sequence = generate_random_sequence(15)
+print(random_sequence)
